@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2f5f95">
+  <title>Notes</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <p id="offline" class="offline" role="status" hidden>You are offline. Your notes are still here.</p>
+
+  <main>
+    <h1>Notes</h1>
+
+    <form id="note-form">
+      <label for="note-text">New note</label>
+      <textarea id="note-text" rows="4" placeholder="Write something…"></textarea>
+      <button type="submit">Add note</button>
+    </form>
+
+    <ul id="note-list" class="note-list"></ul>
+    <p id="empty" class="empty">No notes yet.</p>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
